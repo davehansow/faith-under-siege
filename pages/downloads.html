@@ -1,0 +1,333 @@
+<!-- DOWNLOADS (/downloads) · paste this whole file into ONE Code Block, in ONE full-width section at the top of the page,
+     then delete (or leave) the page's old sections: empty old sections are hidden automatically.
+     To change a download: edit its <a href>. Film + trailer come from Google Drive; the rest are in the Squarespace file library (/s/...).
+     To change a person: edit their <li> in "Cast & crew". -->
+<style>
+.fus-dn-hero .fus-hero__media::after { background: linear-gradient(to top, rgba(10,10,10,0.95) 0%, rgba(10,10,10,0.62) 45%, rgba(10,10,10,0.32) 100%); }
+.fus-dn-bar { background: var(--fus-bg); border-bottom: 1px solid var(--fus-line); }
+.fus-dn-bar .fus-wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding-top: 16px; padding-bottom: 16px; }
+.fus-dn-bar strong { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-fg); }
+.fus-dn-jump { display: flex; flex-wrap: wrap; gap: 8px 22px; margin: 0; padding: 0; list-style: none; }
+.fus .fus-dn-jump a { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-muted); border-bottom: 1px solid transparent; }
+.fus .fus-dn-jump a:hover { color: var(--fus-fg) !important; border-bottom-color: var(--fus-red-text); }
+.fus-dn-anchor { scroll-margin-top: 90px; }
+
+/* Film downloads */
+.fus-dn-films { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px; }
+.fus-dn-film { display: flex; flex-direction: column; }
+.fus-dn-film__art { position: relative; aspect-ratio: 16 / 9; background: #000; overflow: hidden; border-bottom: 3px solid var(--fus-red); }
+.fus-dn-film__art img { display: block; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.fus-dn-film:hover .fus-dn-film__art img { transform: scale(1.03); }
+.fus-dn-film__art span { position: absolute; top: 16px; left: 16px; font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; padding: 7px 10px; background: rgba(10,10,10,0.78); color: var(--fus-fg); }
+.fus-dn-film__body { display: flex; flex-direction: column; gap: 12px; padding-top: 22px; }
+.fus-dn-film__meta { margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-red-text); }
+.fus-dn-film h3 { margin: 0; font-size: clamp(24px, 2.4vw, 32px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.15; }
+.fus-dn-film p.fus-dn-note { margin: 0; font-size: 14px; line-height: 1.55; color: var(--fus-muted); max-width: 520px; }
+.fus-dn-film .fus-btn { align-self: flex-start; margin-top: 8px; }
+
+/* Marketing materials (light) */
+.fus-dn-mat { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 64px; align-items: start; }
+.fus-dn-mat__art { position: sticky; top: 90px; display: flex; flex-direction: column; gap: 16px; }
+.fus-dn-mat__art img { display: block; width: 100%; height: auto; background: #0A0A0A; }
+.fus-dn-mat__art p { margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-light-muted); }
+.fus-dn-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--fus-light-fg); }
+.fus-dn-list li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--fus-light-line); margin: 0; }
+.fus-dn-list li::before { display: none !important; content: none !important; }
+.fus-dn-list__n { font-size: 13px; font-weight: 500; letter-spacing: 0.12em; color: var(--fus-red-on-light); }
+.fus-dn-list h3 { margin: 0 0 4px; font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
+.fus-dn-list p { margin: 0; font-size: 14px; color: var(--fus-light-muted); }
+.fus-dn-list .fus-btn { white-space: nowrap; }
+
+/* Host on YouTube */
+.fus-dn-host { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: 64px; align-items: start; }
+.fus-dn-host__intro p { margin: 0 0 16px; font-size: 17px; line-height: 1.65; color: var(--fus-soft); max-width: 600px; }
+.fus-dn-host__intro p.fus-dn-big { font-size: clamp(22px, 2.2vw, 28px); line-height: 1.35; font-weight: 500; letter-spacing: -0.015em; color: var(--fus-fg); }
+.fus-dn-copy { margin-top: 28px; border-top: 2px solid var(--fus-red); background: var(--fus-surface, #141414); padding: 22px 24px 24px; }
+.fus-dn-copy__head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 12px; }
+.fus-dn-copy__head span { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-muted); }
+.fus .fus-dn-copy button { appearance: none; cursor: pointer; font: inherit; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-fg); background: transparent; border: 0; box-shadow: inset 0 0 0 1px var(--fus-line-strong); padding: 8px 12px; border-radius: 0; }
+.fus .fus-dn-copy button:hover { box-shadow: inset 0 0 0 1px var(--fus-red-text); color: var(--fus-red-text); }
+.fus-dn-copy blockquote { margin: 0; padding: 0; border: 0; font-size: 16px; line-height: 1.6; color: var(--fus-fg); font-style: normal; }
+.fus-dn-can { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.fus-dn-can h3 { margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--fus-line-strong); font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-fg); }
+.fus-dn-can ul { list-style: none; margin: 0; padding: 0; }
+.fus-dn-can li { position: relative; margin: 0 0 12px; padding-left: 26px; font-size: 16px; line-height: 1.5; color: var(--fus-soft); }
+.fus-dn-can li::before { position: absolute; left: 0; top: 0; font-weight: 500; }
+.fus-dn-can .fus-dn-yes li::before { content: "✓"; color: var(--fus-red-text); }
+.fus-dn-can .fus-dn-no li::before { content: "✕"; color: var(--fus-muted); }
+.fus-dn-cid { margin-top: 36px; padding: 22px 24px; box-shadow: inset 0 0 0 1px var(--fus-line-strong); }
+.fus-dn-cid h3 { margin: 0 0 8px; font-size: 20px; font-weight: 500; letter-spacing: -0.01em; }
+.fus-dn-cid p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--fus-soft); }
+.fus-dn-steps { list-style: none; margin: 72px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; counter-reset: fusdn; }
+.fus-dn-steps > li { margin: 0; padding: 22px 0 0; border-top: 2px solid var(--fus-red); counter-increment: fusdn; }
+.fus-dn-steps > li::before { content: "Step " counter(fusdn); display: block; margin-bottom: 12px; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-red-text); }
+.fus-dn-steps h3 { margin: 0 0 10px; font-size: 22px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.2; }
+.fus-dn-steps p { margin: 0 0 12px; font-size: 15px; line-height: 1.6; color: var(--fus-soft); }
+.fus-dn-steps .fus-dn-copy { margin-top: 14px; padding: 16px 18px 18px; }
+.fus-dn-steps .fus-dn-copy blockquote { font-size: 14px; }
+.fus-dn-license { margin-top: 56px; padding-top: 22px; border-top: 1px solid var(--fus-line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 32px; font-size: 14px; color: var(--fus-muted); }
+.fus .fus-dn-license a { color: var(--fus-fg); border-bottom: 1px solid var(--fus-red-text); }
+
+/* Cast (light) */
+.fus-dn-cast .fus-team { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 56px 28px; }
+.fus.fus-dn-cast .fus-team__role { color: var(--fus-red-on-light); }
+.fus.fus-dn-cast .fus-team__name { font-size: 21px; color: var(--fus-light-fg); }
+.fus.fus-dn-cast .fus-team__bio { color: #3A3733; }
+
+/* Contact */
+.fus-dn-contact { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.fus-dn-person { border-top: 2px solid var(--fus-red); padding-top: 22px; display: flex; flex-direction: column; gap: 8px; }
+.fus-dn-person__role { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-red-text); margin: 0; }
+.fus-dn-person h3 { margin: 0; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; }
+.fus .fus-dn-person a.fus-dn-mail { font-size: 18px; color: var(--fus-fg); text-decoration: underline; text-decoration-color: var(--fus-red); text-underline-offset: 4px; word-break: break-all; }
+.fus-dn-social { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--fus-line-strong); }
+.fus-dn-social li { border-bottom: 1px solid var(--fus-line-strong); margin: 0; }
+.fus-dn-social li::before { display: none !important; content: none !important; }
+.fus .fus-dn-social a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 18px 0; color: var(--fus-fg); }
+.fus-dn-social small { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-muted); }
+.fus-dn-social span { font-size: 17px; }
+.fus .fus-dn-social a:hover span { color: var(--fus-red-text); }
+.fus-dn-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+.fus-dn-tags span { font-size: 14px; padding: 9px 14px; box-shadow: inset 0 0 0 1px var(--fus-line-strong); color: var(--fus-soft); }
+
+@media (max-width: 1100px) {
+  .fus-dn-cast .fus-team { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .fus-dn-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 32px; }
+}
+@media (max-width: 900px) {
+  .fus-dn-films, .fus-dn-mat, .fus-dn-host, .fus-dn-contact { grid-template-columns: 1fr; gap: 40px; }
+  .fus-dn-mat__art { display: none; }
+}
+@media (max-width: 800px) { .fus-dn-cast .fus-team { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 44px 20px; } }
+@media (max-width: 600px) {
+  .fus-dn-list li { grid-template-columns: 1fr; gap: 10px; }
+  .fus-dn-list__n { display: none; }
+  .fus-dn-list .fus-btn { justify-self: start; }
+  .fus-dn-steps, .fus-dn-can, .fus-dn-social { grid-template-columns: 1fr; }
+}
+@media (max-width: 520px) { .fus-dn-cast .fus-team { grid-template-columns: 1fr; } }
+</style>
+
+<!-- 1. Hero -->
+<section class="fus fus-hero fus-dn-hero" id="fus-dn-top">
+  <div class="fus-hero__media"><img src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/273a3808-d89e-4538-86b1-43096f5a1af3/Faith+Under+Siege+-+Pitch+Deck_Page.jpg?format=2500w" alt="A damaged church in Ukraine, from the A Faith Under Siege film deck"></div>
+  <div class="fus-wrap fus-hero__body">
+    <p class="fus-eyebrow">Downloads · Amplify the truth</p>
+    <h1 class="fus-h1">Film &amp; marketing assets</h1>
+    <p class="fus-lede">Download the full film and trailer, grab posters, logos and social graphics, and get permission to host <em>A Faith Under Siege</em> on your own YouTube channel.</p>
+    <div class="fus-hero__ctas">
+      <a class="fus-btn fus-btn--red" href="#film">Download the film</a>
+      <a class="fus-btn" href="#host">Host it on YouTube</a>
+      <a class="fus-btn" href="#materials">Marketing materials</a>
+    </div>
+    <div class="fus-stream"><strong>Free to share</strong><span>Creative Commons license</span><span>Full feature &amp; trailer</span><span>Posters, logos &amp; social assets</span></div>
+  </div>
+</section>
+
+<!-- Jump bar -->
+<nav class="fus fus-dn-bar" aria-label="Downloads sections"><div class="fus-wrap">
+  <strong>Downloads</strong>
+  <ul class="fus-dn-jump">
+    <li><a href="#film">Film &amp; trailer</a></li>
+    <li><a href="#materials">Marketing materials</a></li>
+    <li><a href="#host">Host on YouTube</a></li>
+    <li><a href="#cast">Cast &amp; crew</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</div></nav>
+
+<!-- 2. Film downloads -->
+<section class="fus fus-section fus-dn-anchor" id="film"><div class="fus-wrap">
+  <div class="fus-head"><div><p class="fus-eyebrow">Film downloads</p><h2 class="fus-h2">The film and trailer</h2></div></div>
+  <div class="fus-dn-films">
+    <div class="fus-dn-film">
+      <div class="fus-dn-film__art"><img src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/1d8c40f9-6f6a-4834-9650-e222a4526576/AFUS_Youtube+Header.jpg?format=1500w" alt="A Faith Under Siege title art over a damaged church steeple" loading="lazy"><span>Full feature</span></div>
+      <div class="fus-dn-film__body">
+        <p class="fus-dn-film__meta">Documentary · 60 min</p>
+        <h3>A Faith Under Siege</h3>
+        <p class="fus-dn-note">Your download starts automatically after you click. It can take up to 5 seconds, thanks for your patience.</p>
+        <a class="fus-btn fus-btn--red" href="https://drive.google.com/uc?export=download&amp;id=16Ox7TBs77iHmVM5DnSMEjdrlzxoKudjL" target="_blank" rel="noopener">Download the film</a>
+      </div>
+    </div>
+    <div class="fus-dn-film">
+      <div class="fus-dn-film__art"><img src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/1737476421214-K3OGX6QP6P1UOQK188MT/Faith+Under+Siege+-+trailer+Thumb.jpg?format=1500w" alt="Official trailer art for A Faith Under Siege" loading="lazy"><span>Official trailer</span></div>
+      <div class="fus-dn-film__body">
+        <p class="fus-dn-film__meta">Trailer</p>
+        <h3>Film trailer</h3>
+        <p class="fus-dn-note">Your download starts automatically after you click. It can take up to 5 seconds, thanks for your patience.</p>
+        <a class="fus-btn" href="https://drive.google.com/uc?export=download&amp;id=1RM_XDtV202Vws6L6Hl2z27qzbTTBbBEm" target="_blank" rel="noopener">Download the trailer</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 3. Marketing materials (light) -->
+<section class="fus fus-section fus-light fus-dn-anchor" id="materials"><div class="fus-wrap">
+  <div class="fus-head"><div><p class="fus-eyebrow">Marketing materials</p><h2 class="fus-h2">Posters, decks and social assets</h2></div><a class="fus-btn" href="/press-kit">Full press kit</a></div>
+  <div class="fus-dn-mat">
+    <div class="fus-dn-mat__art">
+      <img src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/1737476421214-K3OGX6QP6P1UOQK188MT/Faith+Under+Siege+-+trailer+Thumb.jpg?format=1000w" alt="" loading="lazy">
+      <p>Free for churches, ministries &amp; media</p>
+    </div>
+    <ol class="fus-dn-list">
+      <li><span class="fus-dn-list__n">01</span><div><h3>Official press release</h3><p>Word document</p></div><a class="fus-btn fus-btn--red" href="/s/AFUS-Press-Release-CBN-Launch_429.docx" target="_blank" rel="noopener">Download</a></li>
+      <li><span class="fus-dn-list__n">02</span><div><h3>Official feature film deck</h3><p>PDF</p></div><a class="fus-btn" href="/s/Faith-Under-Seige-Documentary-Digital.pdf" target="_blank" rel="noopener">Download</a></li>
+      <li><span class="fus-dn-list__n">03</span><div><h3>Official poster</h3><p>JPG</p></div><a class="fus-btn" href="/s/FaithUnderSiegedigital.jpg" target="_blank" rel="noopener">Download</a></li>
+      <li><span class="fus-dn-list__n">04</span><div><h3>Logo and title treatment</h3><p>PNG</p></div><a class="fus-btn" href="/s/AFaithUnderSeigeLogo.png" target="_blank" rel="noopener">Download</a></li>
+      <li><span class="fus-dn-list__n">05</span><div><h3>Behind-the-scenes stills</h3><p>ZIP of images</p></div><a class="fus-btn" href="/s/BTS-Stills-FaithUnderSiege.zip" target="_blank" rel="noopener">Download</a></li>
+      <li><span class="fus-dn-list__n">06</span><div><h3>Social media assets</h3><p>ZIP</p></div><a class="fus-btn" href="/s/Social-Media-Faith-Under-Siege.zip" target="_blank" rel="noopener">Download</a></li>
+      <li><span class="fus-dn-list__n">07</span><div><h3>Christianity in Ukraine stats</h3><p>PDF</p></div><a class="fus-btn" href="/s/Christianity-in-Ukraine.pdf" target="_blank" rel="noopener">Open</a></li>
+      <li><span class="fus-dn-list__n">08</span><div><h3>Call to action information</h3><p>How audiences can help</p></div><a class="fus-btn" href="/how-to-help-press-kit-1">Open</a></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- 4. Host on YouTube -->
+<section class="fus fus-section fus-dn-anchor" id="host"><div class="fus-wrap">
+  <div class="fus-head"><div><p class="fus-eyebrow">Permission to host and share</p><h2 class="fus-h2">Host the film on your YouTube channel</h2></div></div>
+  <div class="fus-dn-host">
+    <div class="fus-dn-host__intro">
+      <p class="fus-dn-big">Thank you for helping us share the truth. If you’re ready to help tell the story of Ukraine’s persecuted Church and stolen children, we’re ready to partner with you.</p>
+      <p>We’re called to stand for justice and truth, and we deeply appreciate your willingness to help amplify this urgent message. We warmly invite your ministry or organization to host the film on your own YouTube channel and join us in raising awareness and prayerful support for those suffering.</p>
+      <div class="fus-dn-copy">
+        <div class="fus-dn-copy__head"><span>Add this to your YouTube description</span><button type="button" data-fus-copy>Copy</button></div>
+        <blockquote>This film, A Faith Under Siege, is licensed under CC BY-ND 4.0. Original film and details at www.faithundersiege.com</blockquote>
+      </div>
+    </div>
+    <div>
+      <div class="fus-dn-can">
+        <div class="fus-dn-yes"><h3>What you can do</h3><ul>
+          <li>Upload the full, unedited documentary to your YouTube channel</li>
+          <li>Monetize the video on your channel, if eligible</li>
+          <li>Share and promote the video across your digital platforms</li>
+        </ul></div>
+        <div class="fus-dn-no"><h3>What you may not do</h3><ul>
+          <li>Edit, shorten, or alter the film</li>
+          <li>Use the film for commercial resale or licensing</li>
+          <li>Claim ownership of the content</li>
+        </ul></div>
+      </div>
+      <div class="fus-dn-cid">
+        <h3>Important: Content ID protection</h3>
+        <p><em>A Faith Under Siege</em> is registered with YouTube’s Content ID system to protect against unauthorized use. If you upload the film without following the steps below, your video may be flagged by YouTube. To avoid this, we give you explicit permission to re-upload the film under a Creative Commons license.</p>
+      </div>
+    </div>
+  </div>
+
+  <ol class="fus-dn-steps">
+    <li><h3>Download the video</h3><p>Use the film download above to get the full feature.</p><p><a class="fus-btn" href="#film">Go to download</a></p></li>
+    <li><h3>Upload to your channel</h3><p>You may upload the video as-is to your channel. Do not alter or edit the content in any way.</p></li>
+    <li><h3>Include the required attribution</h3><p>In your video description, please include the following:</p>
+      <div class="fus-dn-copy"><div class="fus-dn-copy__head"><span>Attribution</span><button type="button" data-fus-copy>Copy</button></div>
+        <blockquote>A Faith Under Siege — Courtesy of FaithUnderSiege.com. Used with permission. Licensed under CC BY-NC-ND 4.0.</blockquote></div></li>
+    <li><h3>Respond to any Content ID notice</h3><p>If YouTube flags your video, don’t worry: this is expected. Dispute the claim using YouTube’s standard process, and include this message in the explanation box:</p>
+      <div class="fus-dn-copy"><div class="fus-dn-copy__head"><span>Dispute message</span><button type="button" data-fus-copy>Copy</button></div>
+        <blockquote>We have written permission from the creators of A Faith Under Siege to host this video on our channel under a Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 license.</blockquote></div>
+      <p style="margin-top:12px">We are happy to confirm your permission with YouTube directly if needed.</p></li>
+  </ol>
+
+  <div class="fus-dn-license">
+    <span><em>A Faith Under Siege</em> is distributed under the Creative Commons Attribution–NonCommercial–NoDerivatives 4.0 International License (CC BY-NC-ND 4.0).</span>
+    <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">Read the license</a>
+  </div>
+</div></section>
+
+<!-- 5. Cast & crew (light) -->
+<section class="fus fus-section fus-light fus-dn-cast fus-dn-anchor" id="cast"><div class="fus-wrap">
+  <div class="fus-head"><div><p class="fus-eyebrow">Cast &amp; crew</p><h2 class="fus-h2">The people behind the film</h2></div></div>
+  <ul class="fus-team">
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/6466494d-7df7-45f0-9aec-de93fd671b92/Colby+Barret.jpg?format=750w" alt="Colby Barrett" loading="lazy">
+      <p class="fus-team__role">Producer · Exec. Producer</p>
+      <h3 class="fus-team__name">Colby Barrett, JD, PE</h3>
+      <p class="fus-team__bio">Colby Barrett is an entrepreneur, filmmaker, and former U.S. Marine Corps Captain who led infantry and scout/sniper platoons in the Pacific Rim and Middle East.</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/803f2c91-de58-4d25-9201-560c2c4a410e/Steven+E+Moore.jpg?format=750w" alt="Steven E. Moore" loading="lazy">
+      <p class="fus-team__role">Executive Producer</p>
+      <h3 class="fus-team__name">Steven E. Moore</h3>
+      <p class="fus-team__bio">Former chief of staff in the U.S. House of Representatives who has spent most of his time in Ukraine since day five of the war. He leads the Ukraine Freedom Project (UFP), which has delivered 250 tons of food, medical supplies, body armor, and other critical aid to the front.</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/1d73822c-71a7-4a63-b770-2d035c7c8934/IMG_6541.JPG?format=750w" alt="Anna Shvetsova" loading="lazy">
+      <p class="fus-team__role">Executive Producer</p>
+      <h3 class="fus-team__name">Anna Shvetsova</h3>
+      <p class="fus-team__bio">Anna Shvetsova is the COO of the Ukraine Freedom Project. Raised near the Russian border, she frequently visits the front lines and has engaged with over 100 Congressional offices as an expert on U.S. policy in Ukraine.</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/9067987d-5010-442f-bcba-a1ad339f8248/Christian+Hickey.jpg?format=750w" alt="Christian Hickey" loading="lazy">
+      <p class="fus-team__role">Special Forces Veteran</p>
+      <h3 class="fus-team__name">Christian Hickey</h3>
+      <p class="fus-team__bio">Founder and CEO of Triple A Authority Foundation and a 15-year veteran of both the U.S. military, serving as a Marine and Green Beret, and law enforcement. He now applies his tactical and community service experience to global missions, serving on the front lines in Ukraine.</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/824d4d18-3fa1-49e5-a856-8cba8066d77b/Sarah+Makin.jpeg?format=750w" alt="Sarah Makin" loading="lazy">
+      <p class="fus-team__role">Impact Producer</p>
+      <h3 class="fus-team__name">Sarah Makin</h3>
+      <p class="fus-team__bio">Makin served as Deputy Assistant to President Trump, Senior Director on the National Security Council, and the President’s Senior Advisor on International Religious Freedom. She also served Vice President Mike Pence as Director of Strategic Engagement and External Affairs. Sarah has advocated on behalf of persecuted religious minorities around the world as a representative of the White House and has continued her advocacy work post-White House.</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/f91931d3-94f0-47cd-86a9-a21cf80ec956/Karl.jpg?format=750w" alt="Karl Ahlgren" loading="lazy">
+      <p class="fus-team__role">Chaplain</p>
+      <h3 class="fus-team__name">Karl Ahlgren</h3>
+      <p class="fus-team__bio">Karl Ahlgren is a licensed chaplain in Ukraine and a veteran political advisor with over 40 years of experience in government and advocacy. Since 2023, he has made multiple trips to Ukraine to provide humanitarian support, and amplify the voices of persecuted believers.</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/878064d7-dbbb-43db-b26f-6546008552b7/Yaroslav+Lodygin.jpg?format=750w" alt="Yaroslav Lodygin" loading="lazy">
+      <p class="fus-team__role">Film Director</p>
+      <h3 class="fus-team__name">Yaroslav Lodygin</h3>
+      <p class="fus-team__bio">Yaroslav Lodygin is a Ukrainian film director, producer, and screenwriter best known for his award-winning debut feature, <em>The Wild Fields</em> (2018).</p>
+    </li>
+    <li class="fus-team__card">
+      <img class="fus-team__photo" src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/4847180d-1a56-4abf-9c7e-687b453d8e0d/Charlie+Sadoff.jpg?format=750w" alt="Charlie Sadoff" loading="lazy">
+      <p class="fus-team__role">Producer</p>
+      <h3 class="fus-team__name">Charlie Sadoff</h3>
+      <p class="fus-team__bio">Charlie Sadoff is a producer, director, and editor whose most recent film <em>Against All Enemies</em> premiered to critical acclaim at the 2023 Tribeca Film Festival.</p>
+    </li>
+  </ul>
+</div></section>
+
+<!-- 6. Social & contact -->
+<section class="fus fus-section fus-dn-anchor" id="contact"><div class="fus-wrap">
+  <div class="fus-head"><div><p class="fus-eyebrow">Social media &amp; contact</p><h2 class="fus-h2">Share it and tag us</h2></div><a class="fus-btn" href="/press-kit">Press kit</a></div>
+  <div class="fus-dn-contact">
+    <div class="fus-dn-person">
+      <p class="fus-dn-person__role">PR + media contact</p>
+      <h3>Omri Rahmil</h3>
+      <a class="fus-dn-mail" href="mailto:omri.rahmil@forwardglobal.com">omri.rahmil@forwardglobal.com</a>
+      <p class="fus-eyebrow" style="margin-top:28px">Tag &amp; hashtags</p>
+      <div class="fus-dn-tags"><span>@FaithUnderSiege</span><span>@afaithundersiege</span><span>#AFaithUnderSiege</span><span>#PrayForUkraine</span></div>
+    </div>
+    <div>
+      <ul class="fus-dn-social">
+        <li><a href="https://www.instagram.com/faithundersiege" target="_blank" rel="noopener"><small>Instagram</small><span>@faithundersiege</span></a></li>
+        <li><a href="https://www.facebook.com/afaithundersiege" target="_blank" rel="noopener"><small>Facebook</small><span>afaithundersiege</span></a></li>
+        <li><a href="https://www.youtube.com/@AFaithUnderSiege" target="_blank" rel="noopener"><small>YouTube</small><span>@AFaithUnderSiege</span></a></li>
+        <li><a href="https://x.com/FaithUnderSiege" target="_blank" rel="noopener"><small>X</small><span>@FaithUnderSiege</span></a></li>
+      </ul>
+      <p style="margin:32px 0 0"><a class="fus-btn fus-btn--red" href="/general-screening">Host a screening</a></p>
+    </div>
+  </div>
+</div></section>
+
+<script>
+(function () {
+  var me = document.currentScript, block = me && me.closest('.sqs-block');
+  /* Copy buttons */
+  [].forEach.call(document.querySelectorAll('[data-fus-copy]'), function (b) {
+    b.addEventListener('click', function () {
+      var q = b.closest('.fus-dn-copy').querySelector('blockquote'), t = q.textContent.trim();
+      function done() { b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1800); }
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, function () {});
+      else { var r = document.createRange(); r.selectNodeContents(q); var s = getSelection(); s.removeAllRanges(); s.addRange(r); try { document.execCommand('copy'); done(); } catch (e) {} }
+    });
+  });
+  /* Hide any old sections left empty on the page (skipped inside the Squarespace editor). */
+  function tidy() {
+    if (window.top !== window.self) return;
+    var main = document.querySelector('main') || document.body;
+    [].forEach.call(main.querySelectorAll('.page-section'), function (s) { if (block && s.contains(block)) return; if (!s.querySelector('.sqs-block')) s.style.display = 'none'; });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', tidy); else tidy();
+})();
+</script>
