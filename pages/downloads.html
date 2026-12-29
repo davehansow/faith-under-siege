@@ -31,7 +31,8 @@
 .fus-dn-mat__art { position: sticky; top: 90px; display: flex; flex-direction: column; gap: 16px; }
 .fus-dn-mat__art img { display: block; width: 100%; height: auto; background: #0A0A0A; }
 .fus-dn-mat__art p { margin: 0; font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-light-muted); }
-.fus-dn-list { list-style: none; margin: 0; padding: 0; border-top: 2px solid var(--fus-light-fg); }
+.fus-dn-list { list-style: none; margin: 0; padding: 0; }
+.fus-dn-list li:first-child { padding-top: 0; }
 .fus-dn-list li { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 20px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--fus-light-line); margin: 0; }
 .fus-dn-list li::before { display: none !important; content: none !important; }
 .fus-dn-list__n { font-size: 13px; font-weight: 500; letter-spacing: 0.12em; color: var(--fus-red-on-light); }
@@ -50,7 +51,7 @@
 .fus .fus-dn-copy button:hover { box-shadow: inset 0 0 0 1px var(--fus-red-text); color: var(--fus-red-text); }
 .fus-dn-copy blockquote { margin: 0; padding: 0; border: 0; font-size: 16px; line-height: 1.6; color: var(--fus-fg); font-style: normal; }
 .fus-dn-can { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
-.fus-dn-can h3 { margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--fus-line-strong); font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-fg); }
+.fus .fus-dn-can h3 { margin: 0 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--fus-line-strong); font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-fg); }
 .fus-dn-can ul { list-style: none; margin: 0; padding: 0; }
 .fus-dn-can li { position: relative; margin: 0 0 12px; padding-left: 26px; font-size: 16px; line-height: 1.5; color: var(--fus-soft); }
 .fus-dn-can li::before { position: absolute; left: 0; top: 0; font-weight: 500; }
@@ -81,7 +82,7 @@
 .fus-dn-person__role { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fus-red-text); margin: 0; }
 .fus-dn-person h3 { margin: 0; font-size: 28px; font-weight: 500; letter-spacing: -0.02em; }
 .fus .fus-dn-person a.fus-dn-mail { font-size: 18px; color: var(--fus-fg); text-decoration: underline; text-decoration-color: var(--fus-red); text-underline-offset: 4px; word-break: break-all; }
-.fus-dn-social { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--fus-line-strong); }
+.fus-dn-social { display: block; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--fus-line-strong); }
 .fus-dn-social li { border-bottom: 1px solid var(--fus-line-strong); margin: 0; }
 .fus-dn-social li::before { display: none !important; content: none !important; }
 .fus .fus-dn-social a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 18px 0; color: var(--fus-fg); }
@@ -104,7 +105,7 @@
   .fus-dn-list li { grid-template-columns: 1fr; gap: 10px; }
   .fus-dn-list__n { display: none; }
   .fus-dn-list .fus-btn { justify-self: start; }
-  .fus-dn-steps, .fus-dn-can, .fus-dn-social { grid-template-columns: 1fr; }
+  .fus-dn-steps, .fus-dn-can { grid-template-columns: 1fr; }
 }
 @media (max-width: 520px) { .fus-dn-cast .fus-team { grid-template-columns: 1fr; } }
 </style>
@@ -167,7 +168,7 @@
   <div class="fus-head"><div><p class="fus-eyebrow">Marketing materials</p><h2 class="fus-h2">Posters, decks and social assets</h2></div><a class="fus-btn" href="/press-kit">Full press kit</a></div>
   <div class="fus-dn-mat">
     <div class="fus-dn-mat__art">
-      <img src="https://images.squarespace-cdn.com/content/v1/67855d6ea32c2d2b45267848/1737476421214-K3OGX6QP6P1UOQK188MT/Faith+Under+Siege+-+trailer+Thumb.jpg?format=1000w" alt="" loading="lazy">
+      <img src="/s/FaithUnderSiegedigital.jpg" alt="A Faith Under Siege official poster" loading="lazy">
       <p>Free for churches, ministries &amp; media</p>
     </div>
     <ol class="fus-dn-list">
